@@ -1,7 +1,7 @@
 ﻿using VehicleAnalyser.Backend.Interfaces;
 using VehicleAnalyser.Shared;
 
-namespace VehicleAnalyser.Backend;
+namespace VehicleAnalyser.Backend.Scoringrules;
 
 public abstract class RangeScoreRules(float min, float max, bool isHigherBetter) : IScoringRule {
     public abstract string Name { get; }
@@ -17,6 +17,6 @@ public abstract class RangeScoreRules(float min, float max, bool isHigherBetter)
 
         float t = (value - Min) / (Max - Min);
 
-        return HigherIsBetter ? 1.0f + (t * 9.0f) : 10.0f - (t * 9.0f);
+        return HigherIsBetter ? 1.0f + t * 9.0f : 10.0f - t * 9.0f;
     }
 }

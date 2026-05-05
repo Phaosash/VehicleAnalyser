@@ -1,0 +1,34 @@
+{
+    "rules": {
+        "price": {
+            "min": 20000,
+            "max": 60000,
+            "higherIsBetter": false,
+            "weight": 0.25
+        },
+        "fuel": {
+            "min": 3,
+            "max": 20,
+            "higherIsBetter": false,
+            "weight": 0.30
+        },
+        "insurance": {
+            "min": 600,
+            "max": 1500,
+            "higherIsBetter": false,
+            "weight": 0.15
+        },
+        "rego": {
+            "min": 700,
+            "max": 1200,
+            "higherIsBetter": false,
+            "weight": 0.10
+        },
+        "safety": {
+            "min": 0,
+            "max": 5,
+            "higherIsBetter": true,
+            "weight": 0.20
+        }
+    }
+}

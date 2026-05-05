@@ -1,6 +1,6 @@
 ﻿using VehicleAnalyser.Shared;
 
-namespace VehicleAnalyser.Backend;
+namespace VehicleAnalyser.Backend.Scoringrules;
 
 public class SafteyScoreRule: RangeScoreRules {
     public override string Name => "Saftey";

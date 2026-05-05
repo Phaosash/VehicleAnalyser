@@ -1,6 +1,6 @@
 ﻿using VehicleAnalyser.Shared;
 
-namespace VehicleAnalyser.Backend;
+namespace VehicleAnalyser.Backend.Scoringrules;
 
 public class FuelScoreRule: RangeScoreRules {
     public override string Name => "Fuel";
